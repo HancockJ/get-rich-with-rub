@@ -19,6 +19,8 @@ main, .top, footer { max-width: 640px; margin: 0 auto; padding: 0 16px; }
 
 .top { display: flex; justify-content: space-between; align-items: baseline; padding-top: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .brand { font-family: Anton, sans-serif; font-size: 24px; letter-spacing: .5px; text-transform: uppercase; }
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand img { width: 36px; height: 36px; }
 .brand span { color: var(--money); }
 .tag { color: var(--muted); font-size: 13px; }
 
