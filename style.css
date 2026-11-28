@@ -20,14 +20,19 @@ main, .top, footer { max-width: 640px; margin: 0 auto; padding: 0 16px; }
 .top { display: flex; justify-content: space-between; align-items: baseline; padding-top: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .brand { font-family: Anton, sans-serif; font-size: 24px; letter-spacing: .5px; text-transform: uppercase; }
 .brand { display: flex; align-items: center; gap: 8px; }
-.brand img { width: 36px; height: 36px; }
-.brand span { color: var(--money); }
+.brand img { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--money); }
+.brand { white-space: nowrap; font-weight: 400; }
+.brand b { color: var(--money); font-weight: 400; }
+.top { align-items: center; }
+@media (max-width: 420px) { .tag { display: none; } }
 .tag { color: var(--muted); font-size: 13px; }
 
 section { margin: 28px 0; }
 h1, h2 { font-family: Anton, sans-serif; text-transform: uppercase; letter-spacing: .5px; font-weight: 400; margin: 0 0 10px; }
 h1 { font-size: 44px; line-height: 1; }
 h2 { font-size: 26px; }
+.hero::after { content: ""; display: block; clear: both; }
+.rub { float: right; width: 132px; height: 132px; border-radius: 16px; margin: 0 0 8px 14px; border: 2px solid var(--money); box-shadow: 0 8px 30px rgba(214, 52, 132, .35); }
 .hero p { color: var(--muted); margin: 8px 0 0; }
 .date { color: var(--gold); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
 
