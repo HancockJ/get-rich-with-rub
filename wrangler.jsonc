@@ -1,0 +1,8 @@
+// Cloudflare Workers config: serve this folder as a static site.
+{
+  "name": "get-rich-with-rub",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./" },
+  "preview_urls": true,
+  "previews": {}
+}
