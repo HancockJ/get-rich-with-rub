@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a0f4a"/>
+      <stop offset=".6" stop-color="#b8327f"/>
+      <stop offset="1" stop-color="#ff8a4d"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4fa3"/>
+      <stop offset="1" stop-color="#ffa64d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <circle cx="256" cy="330" r="150" fill="#ffd36b" opacity=".35"/>
+  <!-- silhouette: bald head, aviators, shoulders, bowtie -->
+  <g fill="#140920" stroke="url(#rim)" stroke-width="5">
+    <path d="M40 520 Q50 400 180 372 L332 372 Q462 400 472 520 Z"/>
+    <path d="M214 330 L214 380 L298 380 L298 330 Z" stroke="none"/>
+    <ellipse cx="140" cy="222" rx="18" ry="30"/>
+    <ellipse cx="372" cy="222" rx="18" ry="30"/>
+    <path d="M256 70 C346 70 372 140 370 210 C368 290 330 350 256 354 C182 350 144 290 142 210 C140 140 166 70 256 70 Z"/>
+  </g>
+  <g fill="#ff4fa3" opacity=".9">
+    <path d="M160 196 Q160 186 176 186 L240 186 Q252 188 248 210 Q240 252 204 252 Q166 250 160 212 Z"/>
+    <path d="M352 196 Q352 186 336 186 L272 186 Q260 188 264 210 Q272 252 308 252 Q346 250 352 212 Z"/>
+  </g>
+  <path d="M154 190 L358 190" stroke="#ffa64d" stroke-width="5"/>
+  <path d="M256 412 L190 384 Q180 412 190 442 Z M256 412 L322 384 Q332 412 322 442 Z" fill="#ff4fa3"/>
+  <rect x="242" y="400" width="28" height="24" rx="6" fill="#ffa64d"/>
+  <!-- padlock badge -->
+  <g transform="translate(372 52)">
+    <circle cx="44" cy="44" r="44" fill="#120a22" stroke="url(#rim)" stroke-width="5"/>
+    <path d="M28 42 V32 a16 16 0 0 1 32 0 V42" fill="none" stroke="#ffa64d" stroke-width="7" stroke-linecap="round"/>
+    <rect x="20" y="40" width="48" height="34" rx="7" fill="#ff4fa3"/>
+    <circle cx="44" cy="54" r="5" fill="#120a22"/>
+    <rect x="41.5" y="55" width="5" height="11" rx="2" fill="#120a22"/>
+  </g>
+  <!-- question mark on the head -->
+  <text x="256" y="168" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="96" fill="url(#rim)">?</text>
+</svg>
